@@ -1,4 +1,4 @@
-# Hello! I am Nickolas Sponton Pires Bragato (Nickolas-Bragato) 👋
+# Hello! I am Nickolas Sponton Pires Bragato (Nickolas-Bragato)
 
 ✨ **Computer Engineering student** at [UNASP - Campus Hortolândia](https://unasp.br/) | Passionate about **Computational Neuroscience**, **Problem Solving**, **Technology**, **Hardware** and **Coding**
 
